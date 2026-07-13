@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "user1",
+    "name": "John Doe",
+    "email": "user@gmail.com",
+    "password": "123456",
+    "role": "user",
+    "phone": "+1 555-0101",
+    "avatar": "https://i.pravatar.cc/150?u=user1",
+    "addresses": [
+      {
+        "_id": "addr1",
+        "label": "Home",
+        "street": "123 Main Street",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10001",
+        "country": "USA",
+        "isDefault": true
+      }
+    ],
+    "createdAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "_id": "admin1",
+    "name": "Admin User",
+    "email": "admin@gmail.com",
+    "password": "admin123",
+    "role": "admin",
+    "phone": "+1 555-0100",
+    "avatar": "https://i.pravatar.cc/150?u=admin1",
+    "addresses": [],
+    "createdAt": "2024-01-01T08:00:00Z"
+  }
+]

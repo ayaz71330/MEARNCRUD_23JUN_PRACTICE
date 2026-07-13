@@ -1,0 +1,7 @@
+[
+  { "_id": "rev1", "productId": "prod1", "userId": "user1", "userName": "John Doe", "rating": 5, "title": "Amazing sound quality!", "comment": "Best headphones I've ever owned. The noise cancellation is incredible.", "createdAt": "2024-05-20T10:00:00Z" },
+  { "_id": "rev2", "productId": "prod1", "userId": "user2", "userName": "Jane Smith", "rating": 4, "title": "Great but heavy", "comment": "Sound is excellent but they feel a bit heavy after long sessions.", "createdAt": "2024-05-22T14:00:00Z" },
+  { "_id": "rev3", "productId": "prod2", "userId": "user1", "userName": "John Doe", "rating": 5, "title": "Perfect fitness companion", "comment": "Tracks everything accurately. Battery lasts a full week.", "createdAt": "2024-05-25T09:00:00Z" },
+  { "_id": "rev4", "productId": "prod4", "userId": "user3", "userName": "Mike Johnson", "rating": 5, "title": "Best running shoes", "comment": "Super comfortable for long runs. Great cushioning.", "createdAt": "2024-06-01T16:00:00Z" },
+  { "_id": "rev5", "productId": "prod6", "userId": "user4", "userName": "Sarah Wilson", "rating": 5, "title": "Skin feels amazing", "comment": "Natural ingredients and my skin has never looked better.", "createdAt": "2024-06-05T11:00:00Z" }
+]

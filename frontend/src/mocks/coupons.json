@@ -1,0 +1,6 @@
+[
+  { "_id": "coupon1", "code": "WELCOME10", "discountType": "percentage", "discountValue": 10, "minOrderAmount": 50, "maxDiscount": 25, "usageLimit": 100, "usedCount": 45, "expiresAt": "2025-12-31T23:59:59Z", "isActive": true },
+  { "_id": "coupon2", "code": "SAVE20", "discountType": "percentage", "discountValue": 20, "minOrderAmount": 100, "maxDiscount": 50, "usageLimit": 50, "usedCount": 12, "expiresAt": "2025-06-30T23:59:59Z", "isActive": true },
+  { "_id": "coupon3", "code": "FLAT15", "discountType": "fixed", "discountValue": 15, "minOrderAmount": 75, "maxDiscount": 15, "usageLimit": 200, "usedCount": 89, "expiresAt": "2025-09-30T23:59:59Z", "isActive": true },
+  { "_id": "coupon4", "code": "EXPIRED50", "discountType": "percentage", "discountValue": 50, "minOrderAmount": 200, "maxDiscount": 100, "usageLimit": 10, "usedCount": 10, "expiresAt": "2024-01-01T23:59:59Z", "isActive": false }
+]

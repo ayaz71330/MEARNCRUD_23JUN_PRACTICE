@@ -1,0 +1,245 @@
+[
+  {
+    "_id": "prod1",
+    "name": "Wireless Headphones Pro",
+    "slug": "wireless-headphones-pro",
+    "description": "Premium noise-cancelling wireless headphones with 30-hour battery life and crystal-clear audio quality.",
+    "price": 149.99,
+    "comparePrice": 199.99,
+    "category": "cat1",
+    "categoryName": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600"
+    ],
+    "stock": 45,
+    "rating": 4.5,
+    "reviewCount": 128,
+    "featured": true,
+    "newArrival": false,
+    "bestSeller": true,
+    "tags": ["wireless", "audio", "premium"]
+  },
+  {
+    "_id": "prod2",
+    "name": "Smart Watch Series X",
+    "slug": "smart-watch-series-x",
+    "description": "Advanced fitness tracking smartwatch with heart rate monitor, GPS, and 7-day battery life.",
+    "price": 299.99,
+    "comparePrice": 349.99,
+    "category": "cat1",
+    "categoryName": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600"
+    ],
+    "stock": 30,
+    "rating": 4.7,
+    "reviewCount": 256,
+    "featured": true,
+    "newArrival": true,
+    "bestSeller": true,
+    "tags": ["smartwatch", "fitness", "tech"]
+  },
+  {
+    "_id": "prod3",
+    "name": "Classic Leather Jacket",
+    "slug": "classic-leather-jacket",
+    "description": "Genuine leather jacket with modern fit. Perfect for casual and semi-formal occasions.",
+    "price": 189.99,
+    "comparePrice": 249.99,
+    "category": "cat2",
+    "categoryName": "Fashion",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600"
+    ],
+    "stock": 20,
+    "rating": 4.3,
+    "reviewCount": 89,
+    "featured": true,
+    "newArrival": false,
+    "bestSeller": false,
+    "tags": ["leather", "jacket", "fashion"]
+  },
+  {
+    "_id": "prod4",
+    "name": "Running Shoes Ultra",
+    "slug": "running-shoes-ultra",
+    "description": "Lightweight running shoes with responsive cushioning and breathable mesh upper.",
+    "price": 129.99,
+    "comparePrice": 159.99,
+    "category": "cat4",
+    "categoryName": "Sports",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+    ],
+    "stock": 60,
+    "rating": 4.6,
+    "reviewCount": 312,
+    "featured": false,
+    "newArrival": true,
+    "bestSeller": true,
+    "tags": ["running", "shoes", "sports"]
+  },
+  {
+    "_id": "prod5",
+    "name": "Minimal Desk Lamp",
+    "slug": "minimal-desk-lamp",
+    "description": "Modern LED desk lamp with adjustable brightness and color temperature.",
+    "price": 49.99,
+    "comparePrice": 69.99,
+    "category": "cat3",
+    "categoryName": "Home & Living",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600"
+    ],
+    "stock": 75,
+    "rating": 4.4,
+    "reviewCount": 67,
+    "featured": false,
+    "newArrival": true,
+    "bestSeller": false,
+    "tags": ["lamp", "home", "lighting"]
+  },
+  {
+    "_id": "prod6",
+    "name": "Organic Skincare Set",
+    "slug": "organic-skincare-set",
+    "description": "Complete organic skincare routine with cleanser, toner, and moisturizer.",
+    "price": 79.99,
+    "comparePrice": 99.99,
+    "category": "cat6",
+    "categoryName": "Beauty",
+    "images": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600"
+    ],
+    "stock": 40,
+    "rating": 4.8,
+    "reviewCount": 145,
+    "featured": true,
+    "newArrival": false,
+    "bestSeller": true,
+    "tags": ["skincare", "organic", "beauty"]
+  },
+  {
+    "_id": "prod7",
+    "name": "Bestseller Novel Collection",
+    "slug": "bestseller-novel-collection",
+    "description": "Curated collection of 5 bestselling novels from award-winning authors.",
+    "price": 59.99,
+    "comparePrice": 79.99,
+    "category": "cat5",
+    "categoryName": "Books",
+    "images": [
+      "https://images.unsplash.com/photo-1512820790808-4153f7772b7b?w=600"
+    ],
+    "stock": 100,
+    "rating": 4.2,
+    "reviewCount": 43,
+    "featured": false,
+    "newArrival": false,
+    "bestSeller": true,
+    "tags": ["books", "fiction", "collection"]
+  },
+  {
+    "_id": "prod8",
+    "name": "4K Action Camera",
+    "slug": "4k-action-camera",
+    "description": "Waterproof 4K action camera with image stabilization and wide-angle lens.",
+    "price": 249.99,
+    "comparePrice": 299.99,
+    "category": "cat1",
+    "categoryName": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
+    ],
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 178,
+    "featured": true,
+    "newArrive": true,
+    "newArrival": true,
+    "bestSeller": false,
+    "tags": ["camera", "4k", "action"]
+  },
+  {
+    "_id": "prod9",
+    "name": "Yoga Mat Premium",
+    "slug": "yoga-mat-premium",
+    "description": "Extra thick non-slip yoga mat with carrying strap. Eco-friendly materials.",
+    "price": 39.99,
+    "comparePrice": 49.99,
+    "category": "cat4",
+    "categoryName": "Sports",
+    "images": [
+      "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600"
+    ],
+    "stock": 80,
+    "rating": 4.6,
+    "reviewCount": 92,
+    "featured": false,
+    "newArrival": true,
+    "bestSeller": false,
+    "tags": ["yoga", "fitness", "mat"]
+  },
+  {
+    "_id": "prod10",
+    "name": "Designer Sunglasses",
+    "slug": "designer-sunglasses",
+    "description": "UV400 protection designer sunglasses with polarized lenses.",
+    "price": 89.99,
+    "comparePrice": 119.99,
+    "category": "cat2",
+    "categoryName": "Fashion",
+    "images": [
+      "https://images.unsplash.com/photo-1572635196233-14e4d2d342e5?w=600"
+    ],
+    "stock": 35,
+    "rating": 4.4,
+    "reviewCount": 56,
+    "featured": false,
+    "newArrival": false,
+    "bestSeller": true,
+    "tags": ["sunglasses", "fashion", "accessories"]
+  },
+  {
+    "_id": "prod11",
+    "name": "Bluetooth Speaker Mini",
+    "slug": "bluetooth-speaker-mini",
+    "description": "Portable waterproof Bluetooth speaker with 12-hour playtime.",
+    "price": 69.99,
+    "comparePrice": 89.99,
+    "category": "cat1",
+    "categoryName": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600"
+    ],
+    "stock": 55,
+    "rating": 4.3,
+    "reviewCount": 201,
+    "featured": false,
+    "newArrival": false,
+    "bestSeller": true,
+    "tags": ["speaker", "bluetooth", "portable"]
+  },
+  {
+    "_id": "prod12",
+    "name": "Ceramic Plant Pot Set",
+    "slug": "ceramic-plant-pot-set",
+    "description": "Set of 3 handcrafted ceramic plant pots with drainage holes.",
+    "price": 34.99,
+    "comparePrice": 44.99,
+    "category": "cat3",
+    "categoryName": "Home & Living",
+    "images": [
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600"
+    ],
+    "stock": 65,
+    "rating": 4.7,
+    "reviewCount": 38,
+    "featured": false,
+    "newArrival": true,
+    "bestSeller": false,
+    "tags": ["plants", "home", "decor"]
+  }
+]
