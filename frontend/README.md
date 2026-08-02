@@ -1,16 +1,59 @@
-# React + Vite
+# ShopVerse Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Complete React E-Commerce frontend. Runs fully on **mock data** — no backend required.
 
-Currently, two official plugins are available:
+## Run
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+Open http://localhost:5173
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Demo Login
 
-## Expanding the Oxlint configuration
+| Role | Email | Password |
+|------|-------|----------|
+| User | user@gmail.com | 123456 |
+| Admin | admin@gmail.com | admin123 |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start Vite dev server |
+| `npm run build` | Production build |
+| `npm run preview` | Preview production build |
+
+## Stack
+
+- React 19 + Vite
+- Redux Toolkit + RTK Query
+- React Router v7
+- Material UI
+- React Hook Form + Yup
+- Framer Motion + Recharts
+
+## Structure
+
+```
+src/
+├── app/          # Redux store
+├── api/          # RTK Query + Axios clients
+├── components/   # Reusable UI
+├── features/     # Redux slices
+├── pages/        # Route pages
+├── layouts/      # MainLayout, AdminLayout
+├── routes/       # PrivateRoute, AdminRoute, AppRoutes
+├── mocks/        # JSON mock data
+└── services/     # mockApi.js
+```
+
+## Connecting to Real Backend
+
+1. Implement backend APIs (see `../backend/docs/API_CONTRACT.md`)
+2. Set `VITE_API_URL` in `.env` (see `.env.example`)
+3. Switch RTK Query from `fakeBaseQuery` to Axios (see `../DEPLOYMENT.md`)
+
+For full project docs, see the [root README](../README.md).

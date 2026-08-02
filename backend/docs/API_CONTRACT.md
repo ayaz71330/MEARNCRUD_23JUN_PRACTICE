@@ -1,5 +1,8 @@
 # ShopVerse API Contract
 
+> Use this file as the **source of truth** for request/response shapes while you implement.  
+> Follow steps in [IMPLEMENTATION-ROADMAP.md](./IMPLEMENTATION-ROADMAP.md).
+
 Base URL: `/api`
 
 All responses follow this format:
